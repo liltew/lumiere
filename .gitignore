@@ -1,0 +1,4 @@
+# Zwischendateien des Builds
+lumiere-erinnerungsbuecher/Produktionsdateien/.build/
+__pycache__/
+*.pyc

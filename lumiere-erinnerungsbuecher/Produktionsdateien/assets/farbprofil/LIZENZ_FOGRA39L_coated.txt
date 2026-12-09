@@ -1,0 +1,4 @@
+Files: data/profiles/*
+Copyright: © 2012 Richard Hughes <richard@hughsie.com>
+License: CC0-1.0
+
