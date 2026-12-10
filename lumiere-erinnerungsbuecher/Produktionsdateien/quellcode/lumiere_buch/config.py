@@ -3,7 +3,7 @@
 
 Alle Maße in Millimetern, alle Farben als CMYK-Werte (0–1) für das
 Druckprofil FOGRA39 (ISO Coated v2). Änderungen hier wirken auf alle
-neun Ausgaben gleichzeitig.
+Ausgaben gleichzeitig.
 """
 from pathlib import Path
 

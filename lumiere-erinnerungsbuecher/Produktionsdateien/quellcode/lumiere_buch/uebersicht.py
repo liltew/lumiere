@@ -1,4 +1,4 @@
-"""Kollektionsübersicht (A4 quer, Bildschirm-PDF): alle neun Ausgaben auf einen Blick."""
+"""Kollektionsübersicht (A4 quer, Bildschirm-PDF): alle Ausgaben auf einen Blick."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -45,7 +45,7 @@ def _css() -> str:
 .ue table {{ border-collapse:collapse; width:100%; font-size:7.6pt; }}
 .ue td {{ padding:1.5mm 2mm 1.5mm 0; border-bottom:0.3pt solid {cmyk('haarlinie')}; vertical-align:top; }}
 .ue td:first-child {{ width:46mm; color:{cmyk('tinte_weich')}; }}
-.karte {{ border:0.4pt solid {cmyk('haarlinie')}; padding:3mm 3.4mm; min-height:25mm; }}
+.karte {{ border:0.4pt solid {cmyk('haarlinie')}; padding:1.8mm 2.6mm; min-height:12mm; }}
 .karte b {{ display:block; font-family:Cormorant; font-weight:500; font-size:14pt; margin:0.6mm 0 0.8mm; }}
 """
 
@@ -68,7 +68,7 @@ def _fuss(nr: int, gesamt: int) -> str:
             f'<span>Kollektionsübersicht · {nr} / {gesamt}</span></div>')
 
 
-def _deckblatt() -> str:
+def _deckblatt(ausgaben) -> str:
     himmel = il.sternenhimmel_svg(B, H, seed=909, dichte=0.7, funkeln=8,
                                   ausschluss=[(60, 52, B - 60, 165)],
                                   sternbilder=[("kassiopeia", 222, 20, 40, 0.7), ("grosser_wagen", 20, 150, 50, 0.6)])
@@ -80,7 +80,7 @@ def _deckblatt() -> str:
     <div class="label" style="color:{cmyk('weiss')};margin-bottom:4mm">Die Erinnerungsbuch-Kollektion</div>
     <h1 style="font-size:40pt;color:{cmyk('weiss')}">Erzähl mir deine Geschichte.</h1>
     <p style="font-family:Cormorant;font-style:italic;font-size:14pt;margin-top:5mm;color:{cmyk('weiss')}">
-      Neun Ausgaben · Oma · Opa · Mama · Papa · Onkel · Tante · Bruder · Schwester · Haustier</p>
+      {len(ausgaben)} Ausgaben · {" · ".join(t(A["name"]) for A in ausgaben)}</p>
   </div>
   <div style="position:absolute;left:0;right:0;top:152mm;display:flex;justify-content:center">
     <img src="{LOGO_WEISS.as_uri()}" style="width:58mm" alt="Lumière &amp; Co. Paris"></div>
@@ -99,14 +99,14 @@ def _auf_einen_blick(ausgaben, bilder, nr, gesamt) -> str:
   <div class="spalten">
     <div style="flex:0 0 76mm">
       <img src="{bilder['u1'].as_uri()}" style="width:76mm;display:block;box-shadow:0 0 0 0.4pt {cmyk('haarlinie')}">
-      <p class="klein" style="margin-top:2mm;text-align:center">Einheitliches Cover für alle neun Ausgaben</p>
+      <p class="klein" style="margin-top:2mm;text-align:center">Ein Cover-Design für alle Ausgaben – mit eigener Widmung auf jeder Vorderseite</p>
     </div>
     <div style="flex:1">
-      <p class="text" style="font-size:11pt;margin-bottom:5mm">Neun Erinnerungsbücher zum Ausfüllen, ein gemeinsames Gesicht:
+      <p class="text" style="font-size:10.5pt;margin-bottom:4mm">{len(ausgaben)} Erinnerungsbücher zum Ausfüllen, ein gemeinsames Gesicht:
       tiefschwarzes Cover mit weißer Schrift, dem originalen Lumière-&amp;-Co.-Logo und einem feinen Sternenhimmel.
       Innen erzählt jede Ausgabe ihre eigene Geschichte – mit individuell entwickelten Kapiteln, Fragen und
       kreativen Erinnerungsseiten, illustriert in einer durchgehenden Bildsprache: Jedes Motiv ist ein Sternbild.</p>
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm">{karten}</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:2mm">{karten}</div>
       <p class="klein" style="margin-top:4mm">Jede Ausgabe: DIN A5 Hochformat · {INNENSEITEN_SOLL} Innenseiten + Umschlag ·
       Vorspann mit Widmung, Einleitung, Inhaltsverzeichnis und Steckbrief · sechs Themenkapitel ·
       Fotoalbum · Briefe · Fragen zum Nachdenken · Abschlussseite · Notizen</p>
@@ -172,6 +172,7 @@ def _technik(nr, gesamt, ausgaben) -> str:
     dateien = [
         ("<Ausgabe>/…_Innenteil_Druck.pdf", "Druckdatei Innenteil, PDF/X-4 mit Beschnitt"),
         ("<Ausgabe>/…_Cover_Druck.pdf", "Coverdatei U1 + U4, PDF/X-4 mit Beschnitt"),
+        ("<Ausgabe>/…_PEECHO_Buchdatei_A5_46-Seiten.pdf", "Für Peecho: Vorderdeckel + 44 Innenseiten + Rückdeckel, A5 ohne Beschnitt, RGB, PDF/X-4"),
         ("<Ausgabe>/…_Komplett_Ansicht.pdf", "Ganzes Buch zum Ansehen: klickbares Inhaltsverzeichnis, Lesezeichen"),
         ("Produktionsdateien/umschlag/", "Softcover-Umschläge mit Rücken je Ausgabe"),
         ("Produktionsdateien/vorschau/", "Cover in 300 dpi, Seitenübersichten aller Ausgaben"),
@@ -195,7 +196,7 @@ def _technik(nr, gesamt, ausgaben) -> str:
 
 def uebersicht_html(ausgaben: list[dict], bilder: dict) -> str:
     gesamt = len(ausgaben) + 3
-    body = [_deckblatt(), _auf_einen_blick(ausgaben, bilder, 2, gesamt)]
+    body = [_deckblatt(ausgaben), _auf_einen_blick(ausgaben, bilder, 2, gesamt)]
     for i, A in enumerate(ausgaben, 1):
         body.append(_ausgabe_seite(i, A, bilder[A["key"]], i + 2, gesamt))
     body.append(_technik(gesamt, gesamt, ausgaben))

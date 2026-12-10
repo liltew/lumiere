@@ -42,12 +42,12 @@ svg {{ display:block; }}
 .umschlagseite {{ page:umschlag; color:{cmyk('weiss')}; padding:0; }}
 .ebene {{ position:absolute; left:0; top:0; width:{TRIM_W}mm; height:{TRIM_H}mm; }}
 
-.kopf {{ position:absolute; top:9.2mm; left:0; right:0; text-align:center; font-size:6.1pt; font-weight:400;
+.kopf {{ position:absolute; top:10.6mm; left:0; right:0; text-align:center; font-size:6.1pt; font-weight:400;
          letter-spacing:0.26em; text-transform:uppercase; color:{cmyk('grau')}; }}
 .recto .kopf {{ left:{M_INNEN}mm; right:{M_AUSSEN}mm; }}
 .verso .kopf {{ left:{M_AUSSEN}mm; right:{M_INNEN}mm; }}
 .kopf svg {{ display:inline-block; vertical-align:-0.35mm; margin:0 2.2mm; }}
-.folio {{ position:absolute; bottom:9.6mm; left:0; right:0; text-align:center; font-size:7pt;
+.folio {{ position:absolute; bottom:10.6mm; left:0; right:0; text-align:center; font-size:7pt;
           font-weight:400; letter-spacing:0.14em; color:{cmyk('tinte_weich')}; }}
 .recto .folio {{ left:{M_INNEN}mm; right:{M_AUSSEN}mm; }}
 .verso .folio {{ left:{M_AUSSEN}mm; right:{M_INNEN}mm; }}

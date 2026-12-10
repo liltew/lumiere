@@ -64,7 +64,7 @@ def u1_inhalt(A: dict, himmel_links: float | None, ruecken: float = RUECKEN_MM) 
 <div class="ebene">
   <div style="position:absolute;left:0;right:0;top:{U1_TITEL_TOP - 11}mm;display:flex;justify-content:center">{il.funkel_svg(4.2, 'weiss')}</div>
   <h1 style="position:absolute;left:14mm;right:14mm;top:{U1_TITEL_TOP}mm;text-align:center;font-size:31pt;
-             line-height:1.08;font-weight:500;color:{cmyk('weiss')};letter-spacing:0.01em">Erzähl mir<br>deine Geschichte.</h1>
+             line-height:1.08;font-weight:500;color:{cmyk('weiss')};letter-spacing:0.01em">{A.get("buchtitel", "Erzähl mir<br>deine Geschichte.")}</h1>
   <div style="position:absolute;left:14mm;right:14mm;top:{U1_PERSON_TOP}mm;text-align:center;font-family:Cormorant;
               font-style:italic;font-weight:500;font-size:17pt;line-height:1.2;color:{cmyk('weiss')}">{t(A['fuer'])}</div>
   <div style="position:absolute;left:0;right:0;top:{U1_LOGO_TOP}mm;display:flex;justify-content:center">

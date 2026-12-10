@@ -2,7 +2,7 @@
 """Erzeugt die komplette Kollektion „Erzähl mir deine Geschichte.“ von Lumière & Co. Paris.
 
 Aufruf (aus diesem Ordner):
-    python3 build.py                 # alle neun Ausgaben, Übersicht, Prüfbericht, ZIP
+    python3 build.py                 # alle Ausgaben, Übersicht, Prüfbericht, ZIP
     python3 build.py oma haustier    # nur ausgewählte Ausgaben (ohne Übersicht/ZIP)
 
 Ergebnis:
@@ -31,7 +31,8 @@ from lumiere_buch import illustrationen as il
 from lumiere_buch import seiten as S
 from lumiere_buch.config import BUILD_TMP, KOLLEKTION, PRODUKTION, RUECKEN_MM, SCHRIFTEN, TRIM_H, TRIM_W
 
-AUSGABEN = ["oma", "opa", "mama", "papa", "onkel", "tante", "bruder", "schwester", "haustier"]
+AUSGABEN = ["oma", "opa", "mama", "papa", "onkel", "tante", "bruder", "schwester", "haustier",
+            "paar", "partnerin", "partner", "beste_freundin", "bester_freund"]
 PRAEFIX = "Erzaehl-mir-deine-Geschichte"
 ZIP_NAME = "Lumiere-Co-Paris_Erzaehl-mir-deine-Geschichte_Kollektion.zip"
 UMSCHLAG = PRODUKTION / "umschlag"
@@ -45,11 +46,12 @@ def lade(key: str) -> dict:
 
 def dateinamen(A: dict) -> dict[str, Path]:
     ordner = KOLLEKTION / A["ordner"]
-    n = A["name"]
+    n = A.get("datei", A["name"])
     return {
         "innen": ordner / f"{PRAEFIX}_{n}_Innenteil_Druck.pdf",
         "cover": ordner / f"{PRAEFIX}_{n}_Cover_Druck.pdf",
         "ansicht": ordner / f"{PRAEFIX}_{n}_Komplett_Ansicht.pdf",
+        "peecho": ordner / f"{PRAEFIX}_{n}_PEECHO_Buchdatei_A5_46-Seiten.pdf",
         "spread": UMSCHLAG / f"{PRAEFIX}_{n}_Softcover-Umschlag_Ruecken-{str(RUECKEN_MM).replace('.', '-')}mm_Druck.pdf",
     }
 
@@ -148,7 +150,16 @@ def baue_ausgabe(A: dict, B: qa.Bericht) -> dict:
     qa.pdf_pruefen(p["spread"], B, seiten_soll=1, breite_mm=2 * TRIM_W + RUECKEN_MM, hoehe_mm=TRIM_H,
                    beschnitt=True, pdfx=True)
 
-    # 4) Komplettansicht (Bildschirmfarben, ohne Beschnitt, klickbares Inhaltsverzeichnis)
+    # 4) Peecho-Buchdatei: Vorderdeckel + 44 Innenseiten + Rückdeckel = 46 Seiten (gerade),
+    #    A5 ohne Beschnitt/Schnittmarken, RGB, PDF/X-4 mit sRGB-OutputIntent, keine Links
+    doc = buch.schreibe_pdf(buch.peecho_html(A), p["peecho"], pdfx=True, srgb=True)
+    qa.layout_pruefen(doc, p["peecho"].name, buch.INNENSEITEN_SOLL + 2, B)
+    qa.pdf_pruefen(p["peecho"], B, seiten_soll=buch.INNENSEITEN_SOLL + 2, breite_mm=TRIM_W, hoehe_mm=TRIM_H,
+                   beschnitt=False, pdfx=True, rgb_erlaubt=True, toc=toc, folio_versatz=1, kapitel=kapitel)
+    if (buch.INNENSEITEN_SOLL + 2) % 2:
+        B.fehler(p["peecho"].name, "-", "Seitenzahl", "ungerade – Peecho verlangt eine gerade Seitenzahl")
+
+    # 5) Komplettansicht (Bildschirmfarben, ohne Beschnitt, klickbares Inhaltsverzeichnis)
     html = buch.bildschirmfarben(buch.innenteil_html(A, S.Modus(links=True, druck=False), mit_umschlag=True))
     doc = buch.schreibe_pdf(html, p["ansicht"], pdfx=False)
     qa.layout_pruefen(doc, p["ansicht"].name, buch.INNENSEITEN_SOLL + 2, B)
@@ -167,8 +178,8 @@ def baue_ausgabe(A: dict, B: qa.Bericht) -> dict:
 
     # 5) Vorschauen
     VORSCHAU.mkdir(parents=True, exist_ok=True)
-    png(p["ansicht"], VORSCHAU / f"{A['name']}_Rueckseite_300dpi.png", 300, seite=buch.INNENSEITEN_SOLL + 2)
-    kontaktbogen(p["ansicht"], VORSCHAU / f"{A['name']}_Seitenuebersicht.png",
+    png(p["ansicht"], VORSCHAU / f"{A.get('datei', A['name'])}_Rueckseite_300dpi.png", 300, seite=buch.INNENSEITEN_SOLL + 2)
+    kontaktbogen(p["ansicht"], VORSCHAU / f"{A.get('datei', A['name'])}_Seitenuebersicht.png",
                  f"Erzähl mir deine Geschichte. – {A['ausgabe_label']} – Seitenübersicht")
     # Bilder für die Kollektionsübersicht
     tmp = BUILD_TMP / "uebersicht" / A["key"]
@@ -293,7 +304,7 @@ def main() -> int:
         if len(doc.pages) != len(ausgaben) + 3:
             B.fehler(ue.name, "-", "Seitenanzahl", f"{len(doc.pages)} statt {len(ausgaben) + 3}")
         else:
-            B.ok(ue.name, "Seitenanzahl", f"{len(doc.pages)} (Deckblatt, Überblick, 9 Ausgaben, Technik)")
+            B.ok(ue.name, "Seitenanzahl", f"{len(doc.pages)} (Deckblatt, Überblick, {len(ausgaben)} Ausgaben, Technik)")
     bericht = bericht_schreiben(B, ausgaben, time.time() - t0)
     if alles:
         z = schreibe_zip()

@@ -1,6 +1,6 @@
 # Erzähl mir deine Geschichte. – Die Erinnerungsbuch-Kollektion von Lumière & Co. Paris
 
-Neun Erinnerungsbücher zum Ausfüllen, alle im DIN-A5-Hochformat und mit demselben Cover-Design:
+Vierzehn Erinnerungsbücher zum Ausfüllen, alle im DIN-A5-Hochformat und mit demselben Cover-Design:
 tiefschwarz, weiße Schrift, das originale Lumière-&-Co.-Logo und ein feiner Sternenhimmel.
 Auf jeder Vorderseite steht unter dem Titel die Widmung der Ausgabe, z. B. „Für meine Oma“.
 Jede Ausgabe hat eigene Kapitel, eigene Fragen und eigene kreative Erinnerungsseiten.
@@ -16,18 +16,24 @@ Jede Ausgabe hat eigene Kapitel, eigene Fragen und eigene kreative Erinnerungsse
 | `Bruder/` | Für meinen Bruder | Unsere Anfänge · Groß werden · Mein Weg · Herzenssachen · Wir zwei · Blick nach vorn |
 | `Schwester/` | Für meine Schwester | Wo wir herkommen · Flügge werden · Meine Welt · Herzensmenschen · Wir zwei · Was noch kommt |
 | `Haustier/` | Für dich und deinen Liebling (Hund, Katze und andere Tiere) | Wie alles begann · Der erste gemeinsame Tag · Ganz schön eigen · Unser Alltag · Abenteuer & Erinnerungen · Was uns verbindet |
+| `Paar/` | Für uns zwei – zum gemeinsamen Ausfüllen (Titel „Unsere Geschichte.“) | Zwei Wege · Wie alles begann · Unsere ersten Male · Unser Alltag · Stürme & Sterne · Unsere Zukunft |
+| `Partnerin/` | Für meine Liebste (feste Freundin) | Wo du herkommst · Wer du bist · Wie wir uns fanden · Wir zwei · Was uns stark macht · Unsere Zukunft |
+| `Partner/` | Für meinen Liebsten (fester Freund) | Wo du herkommst · Wer du bist · Wie wir uns fanden · Wir zwei · Was uns stark macht · Unsere Zukunft |
+| `Beste-Freundin/` | Für meine beste Freundin | Wo du herkommst · Jung und frei · Wie wir uns fanden · Wir zwei · Herzenssachen · Blick nach vorn |
+| `Bester-Freund/` | Für meinen besten Freund | Wo du herkommst · Jung und frei · Wie wir uns fanden · Wir zwei · Herzenssachen · Blick nach vorn |
 
 ## Dateien je Ausgabe
 
 | Datei | Wofür |
 |---|---|
+| `…_PEECHO_Buchdatei_A5_46-Seiten.pdf` | **Für Peecho**: eine Datei mit Vorderdeckel, 44 Innenseiten und Rückdeckel (46 Seiten), A5 ohne Beschnitt, RGB, PDF/X-4 |
 | `…_Innenteil_Druck.pdf` | **Druckdatei** Innenteil: 44 Seiten, PDF/X-4, FOGRA39, 3 mm Beschnitt |
 | `…_Cover_Druck.pdf` | **Coverdatei**: Vorderseite (U1) und Rückseite (U4), PDF/X-4, 3 mm Beschnitt |
 | `…_Komplett_Ansicht.pdf` | Das ganze Buch zum Ansehen (Cover + 44 Seiten + Rückseite) in Bildschirmfarben, mit klickbarem Inhaltsverzeichnis und Lesezeichen |
 
 ## Weitere Dateien
 
-- `Kollektionsuebersicht.pdf` – alle neun Ausgaben auf einen Blick (Kapitel, Beispielfragen, Seitenvorschauen, technische Daten)
+- `Kollektionsuebersicht.pdf` – alle Ausgaben auf einen Blick (Kapitel, Beispielfragen, Seitenvorschauen, technische Daten)
 - `Lumiere-Co-Paris_Erzaehl-mir-deine-Geschichte_Kollektion.zip` – die vollständige Kollektion inklusive aller Produktionsdateien
 - `Produktionsdateien/`
   - `umschlag/` – Softcover-Umschläge mit Rücken je Ausgabe

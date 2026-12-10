@@ -151,7 +151,7 @@ def _run(*cmd):
 
 
 def pdf_pruefen(pfad, bericht: Bericht, *, seiten_soll: int, breite_mm: float, hoehe_mm: float,
-                beschnitt: bool, pdfx: bool, toc: list | None = None, folio_versatz: int = 0,
+                beschnitt: bool, pdfx: bool, toc: list | None = None, folio_versatz: int = 0, rgb_erlaubt: bool = False,
                 kapitel: list | None = None):
     name = pfad.name
     r = pypdf.PdfReader(str(pfad))
@@ -198,7 +198,7 @@ def pdf_pruefen(pfad, bericht: Bericht, *, seiten_soll: int, breite_mm: float, h
             if min(xppi, yppi) < 300:
                 low.append(f"S.{parts[0]}: {xppi} ppi")
             col = parts[5]
-            if pdfx and col not in ("gray", "cmyk"):
+            if pdfx and col not in (("gray", "rgb", "icc") if rgb_erlaubt else ("gray", "cmyk")):
                 bericht.fehler(name, parts[0], "Farbraum Bild", col)
     if low:
         bericht.fehler(name, "-", "Bildauflösung", "; ".join(low))
@@ -220,7 +220,9 @@ def pdf_pruefen(pfad, bericht: Bericht, *, seiten_soll: int, breite_mm: float, h
                 txt = st.decode("latin1", "ignore")
                 rgb += len(re.findall(r"(?<![A-Za-z])(?:[\d.]+\s+){3}(rg|RG)\b", txt))
                 rgb += txt.count("/DeviceRGB")
-        if rgb:
+        if rgb_erlaubt:
+            bericht.ok(name, "Farbraum", "RGB (sRGB-OutputIntent, wie von Peecho verlangt)")
+        elif rgb:
             bericht.fehler(name, "-", "Farbraum", f"{rgb} RGB-Farbangaben gefunden")
         else:
             bericht.ok(name, "Farbraum", "nur CMYK/Graustufen (FOGRA39-OutputIntent)")
@@ -272,7 +274,7 @@ def pdf_pruefen(pfad, bericht: Bericht, *, seiten_soll: int, breite_mm: float, h
             else:
                 bericht.ok(name, "Inhaltsverzeichnis klickbar", f"{links} interne Links, Lesezeichen vorhanden")
             # Sprungziele der Verweise auf der Inhaltsseite auflösen und mit dem Verzeichnis vergleichen
-            inhalt_idx = next(i for i, txt in enumerate(texte) if "Was dich erwartet" in txt)
+            inhalt_idx = 3 + folio_versatz  # Innenseite 4 = Inhaltsverzeichnis
             ziele = []
             for a in r.pages[inhalt_idx].get("/Annots") or []:
                 a = a.get_object()

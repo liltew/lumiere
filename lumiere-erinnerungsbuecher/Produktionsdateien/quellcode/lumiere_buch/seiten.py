@@ -113,7 +113,7 @@ def p_titel(s, A, M):
 <div class="ebene">
   <div style="position:absolute;left:0;right:0;top:34mm;display:flex;justify-content:center">{il.motiv_svg('kassiopeia', 30, 'hell')}</div>
   <div style="position:absolute;left:18mm;right:18mm;top:66mm;text-align:center">
-    <h1 style="font-size:30pt;line-height:1.06">Erzähl mir<br>deine Geschichte.</h1>
+    <h1 style="font-size:30pt;line-height:1.06">{A.get("buchtitel", "Erzähl mir<br>deine Geschichte.")}</h1>
     {il.trenner_svg(44, css='margin:6mm auto 0')}
     <p class="unterzeile" style="font-size:15pt;margin-top:5mm;color:{cmyk('tinte')}">{t(A['fuer'])}</p>
   </div>
@@ -147,7 +147,7 @@ def p_einleitung(s, A, M):
 {titelblock('Einleitung', d.get('titel', 'Bevor du beginnst'), motiv='buch', motiv_breite=22)}
 <div class="text">{absaetze}</div>
 <div style="margin-top:6mm;padding-top:4mm;border-top:0.3pt solid {cmyk('haarlinie')}">
-  <div class="label" style="margin-bottom:1mm">So entsteht dein Buch</div>{tipps}
+  <div class="label" style="margin-bottom:1mm">{t(d.get("tipps_titel", "So entsteht dein Buch"))}</div>{tipps}
 </div>"""
     return rahmen(s, inhalt)
 
@@ -164,7 +164,7 @@ def p_inhalt(s, A, M):
         else:
             rows.append(f'<div class="eintrag">{inner}</div>')
     inhalt = f"""
-{titelblock('Inhalt', 'Was dich erwartet', motiv='kompass', motiv_breite=14)}
+{titelblock('Inhalt', A.get('inhalt_titel', 'Was dich erwartet'), motiv='kompass', motiv_breite=14)}
 <div class="toc">{''.join(rows)}</div>"""
     return rahmen(s, inhalt, stil="display:block")
 
@@ -527,6 +527,8 @@ def p_checkliste(s, A, M):
 def p_wer_von_uns(s, A, M):
     d = s.daten
     a, b = d.get("spalten", ["ich", "du"])
+    # Leere Spaltenüberschrift = Schreiblinie, z. B. für Initialen
+    leer_kopf = f'<span style="display:inline-block;width:9mm;border-bottom:0.45pt solid {cmyk("linie")};height:3.4mm"></span>'
     rows = "".join(
         f'<div style="display:flex;align-items:center;height:9.4mm;border-bottom:0.3pt solid {cmyk("haarlinie")}">'
         f'<span class="satz" style="flex:1;margin:0">… {t(x)}</span>'
@@ -542,7 +544,7 @@ def p_wer_von_uns(s, A, M):
         for _ in range(d.get("leer", 2)))
     inhalt = _kreativ_kopf(d, "zwillinge") + f"""
 <div style="display:flex;padding-bottom:1mm;border-bottom:0.45pt solid {cmyk('gold')}">
-  <span class="label" style="flex:1">Wer von uns …</span><span class="label" style="width:13mm;text-align:center;letter-spacing:0.15em">{t(a)}</span><span class="label" style="width:13mm;text-align:center;letter-spacing:0.15em">{t(b)}</span>
+  <span class="label" style="flex:1">Wer von uns …</span><span class="label" style="width:13mm;text-align:center;letter-spacing:0.15em">{t(a) if a else leer_kopf}</span><span class="label" style="width:13mm;text-align:center;letter-spacing:0.15em">{t(b) if b else leer_kopf}</span>
 </div>{rows}"""
     return rahmen(s, inhalt)
 

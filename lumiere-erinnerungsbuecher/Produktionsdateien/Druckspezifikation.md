@@ -1,9 +1,27 @@
 # Druckspezifikation – „Erzähl mir deine Geschichte.“
 
-Für alle neun Ausgaben gleich. Alle Druckdateien werden aus `quellcode/build.py` erzeugt und automatisch geprüft
+Für alle Ausgaben gleich. Alle Druckdateien werden aus `quellcode/build.py` erzeugt und automatisch geprüft
 (siehe `QA-Bericht.md`).
 
-## Format und Umfang
+## Druck bei Peecho (empfohlen)
+
+Für Peecho gibt es je Ausgabe **eine** Datei: `<Ausgabe>/…_PEECHO_Buchdatei_A5_46-Seiten.pdf`.
+
+| Vorgabe von Peecho | Umsetzung |
+|---|---|
+| Eine PDF mit Einzelseiten: Vorderdeckel, Innenseiten, Rückdeckel | Seite 1 = Vorderdeckel, Seiten 2–45 = 44 Innenseiten, Seite 46 = Rückdeckel |
+| Gerade Seitenzahl (24–298) | **46 Seiten**, wird bei jedem Build geprüft |
+| Genau 148 × 210 mm, kein Beschnitt, keine Schnittmarken | MediaBox = TrimBox = 148 × 210 mm |
+| Mind. 10 mm Rand, zur Bindung mehr | Text mind. 10 mm vom Rand, Bundsteg 19 mm, Kopfzeile und Seitenzahl 10,6 mm vom Rand |
+| RGB, 300 dpi, Schriften eingebettet, PDF/X-4 | PDF/X-4 mit sRGB-OutputIntent, Logo 510–880 ppi, alle Schriften eingebettet, keine Links |
+| Innenseiten der Deckel und Vorsatz bleiben weiß | sind nicht in der PDF enthalten |
+| Kein Text über die Buchmitte, Bilder über zwei Seiten mit Überlappung | jede Seite steht für sich, es gibt keine doppelseitigen Motive |
+
+**Buchrücken:** Einen bedruckten Rücken mit Titel bietet Peecho nur mit einem **Händlerkonto (Merchant)**.
+Mit „Upload & Order“ bleibt der Rücken leer. Die Rückenbreite rechnet Peecho selbst aus. Die Umschläge mit
+3,5-mm-Rücken in `umschlag/` sind deshalb nur für klassische Druckereien gedacht.
+
+## Format und Umfang (klassische Druckerei)
 
 | | |
 |---|---|

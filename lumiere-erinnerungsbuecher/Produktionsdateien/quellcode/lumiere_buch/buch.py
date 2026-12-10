@@ -14,7 +14,8 @@ from .config import RUECKEN_MM, TRIM_H, TRIM_W
 INNENSEITEN_SOLL = 44  # durch 4 teilbar (Bogenmontage / Bindung)
 
 # Ausgabebedingung für PDF/X: eindeutiger Bezeichner statt Profilbeschreibung
-ColorProfile.name = property(lambda self: "FOGRA39")
+# (FOGRA39 für die CMYK-Druckdateien, sRGB für die Peecho-Datei)
+ColorProfile.name = property(lambda self: "FOGRA39" if len(self.components) == 4 else "sRGB IEC61966-2.1")
 
 
 @dataclass
@@ -38,7 +39,7 @@ def seitenfolge(A: dict) -> tuple[list[S.Seite], list[Abschnitt]]:
     # 1–5 Vorspann
     add("titel", lesezeichen="Titel")
     add("widmung", A.get("widmung", {}), lesezeichen="Widmung")
-    add("einleitung", A["einleitung"], lesezeichen="Bevor du beginnst")
+    add("einleitung", A["einleitung"], lesezeichen=A["einleitung"].get("titel", "Bevor du beginnst"))
     add("inhalt", {}, lesezeichen="Inhalt")
     st = A["steckbrief"]
     add("steckbrief", st, anker="s-steckbrief", lesezeichen=st["titel"])
@@ -100,6 +101,12 @@ def _doc(body: str, titel: str, A: dict | None, beschnitt: bool, extra_css: str 
 </head><body>{body}</body></html>"""
 
 
+def peecho_html(A: dict) -> str:
+    """Peecho-Buchdatei: eine PDF mit Einzelseiten Vorderdeckel, 44 Innenseiten, Rückdeckel
+    (46 Seiten, gerade), A5 ohne Beschnitt und ohne Schnittmarken, RGB-Farben."""
+    return bildschirmfarben(innenteil_html(A, S.Modus(links=False, druck=False), mit_umschlag=True))
+
+
 def innenteil_html(A: dict, modus: S.Modus, mit_umschlag: bool = False) -> str:
     pages, _ = seitenfolge(A)
     body = "".join(S.render(p, A, modus) for p in pages)
@@ -120,9 +127,12 @@ def spread_html(A: dict, ruecken: float = RUECKEN_MM) -> str:
                 beschnitt=True, breite=b, hoehe=TRIM_H)
 
 
-def schreibe_pdf(html_text: str, ziel, pdfx: bool = True) -> weasyprint.Document:
+def schreibe_pdf(html_text: str, ziel, pdfx: bool = True, srgb: bool = False) -> weasyprint.Document:
+    """pdfx: PDF/X-4. srgb: OutputIntent sRGB statt FOGRA39 (RGB-Druckdatei, z. B. für Peecho)."""
     doc = weasyprint.HTML(string=html_text, base_url=str(ziel)).render()
     opts = {"pdf_variant": "pdf/x-4"} if pdfx else {"pdf_version": "1.6"}
+    if pdfx and srgb:
+        opts["output_intent"] = "srgb"
     doc.write_pdf(ziel, **opts)
     return doc
 
