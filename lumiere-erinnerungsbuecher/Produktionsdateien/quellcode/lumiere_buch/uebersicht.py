@@ -173,7 +173,7 @@ def _technik(nr, gesamt, ausgaben) -> str:
         ("<Ausgabe>/…_Innenteil_Druck.pdf", "Druckdatei Innenteil, PDF/X-4 mit Beschnitt"),
         ("<Ausgabe>/…_Cover_Druck.pdf", "Coverdatei U1 + U4, PDF/X-4 mit Beschnitt"),
         ("<Ausgabe>/…_Komplett_Ansicht.pdf", "Ganzes Buch zum Ansehen: klickbares Inhaltsverzeichnis, Lesezeichen"),
-        ("Produktionsdateien/umschlag/", "Cover-Vorderseite einzeln und Softcover-Umschläge mit Rücken"),
+        ("Produktionsdateien/umschlag/", "Softcover-Umschläge mit Rücken je Ausgabe"),
         ("Produktionsdateien/vorschau/", "Cover in 300 dpi, Seitenübersichten aller Ausgaben"),
         ("Produktionsdateien/illustrationen/", "Alle Sternbild-Illustrationen als SVG"),
         ("Produktionsdateien/quellcode/", "Quellcode und Inhalte – alle Dateien sind reproduzierbar erzeugt"),

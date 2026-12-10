@@ -22,7 +22,7 @@ Für alle neun Ausgaben gleich. Alle Druckdateien werden aus `quellcode/build.py
 | Innenteil | 4/4-farbig (Euroskala). Texte und Schreiblinien nur im Schwarzkanal (K), Gold-Akzente C28 M36 Y72 K8 |
 | Umschlag | 4/0-farbig. Tiefschwarz C40 M30 Y30 K100 (200 % Farbauftrag), Schrift und Logo weiß ausgespart |
 | Schwarze Auftaktseiten | gleiches Tiefschwarz, vollflächig bis in den Beschnitt |
-| Rasterbilder | nur das Logo, als Graustufenbild mit 408–880 ppi (Druckfassung des Originals, pixelgleich) |
+| Rasterbilder | nur das Logo, als Graustufenbild mit 510–880 ppi (Druckfassung des Originals, pixelgleich) |
 | Schriften | Cormorant Garamond und Inter, vollständig eingebettet (SIL Open Font License) |
 | Illustrationen | Vektorgrafiken, keine Haarlinien unter 0,25 pt |
 
@@ -50,5 +50,4 @@ bewusst keine Schrift auf dem Rücken.
 | `<Ausgabe>/…_Innenteil_Druck.pdf` | 44 Innenseiten | PDF/X-4, 154 × 216 mm inkl. Beschnitt |
 | `<Ausgabe>/…_Cover_Druck.pdf` | Seite 1 = U1, Seite 2 = U4 | PDF/X-4, 154 × 216 mm inkl. Beschnitt |
 | `umschlag/…_<Ausgabe>_Softcover-Umschlag_Ruecken-3-5mm_Druck.pdf` | U4, Rücken und U1 als ein Bogen | PDF/X-4, 305,5 × 216 mm inkl. Beschnitt |
-| `umschlag/…_Cover-Vorderseite_alle-Ausgaben_Druck.pdf` | U1, für alle Ausgaben gleich | PDF/X-4 |
 | `<Ausgabe>/…_Komplett_Ansicht.pdf` | Ganzes Buch zur Ansicht (sRGB), **nicht für den Druck** | PDF 1.6 |

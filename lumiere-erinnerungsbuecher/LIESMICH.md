@@ -1,7 +1,8 @@
 # Erzähl mir deine Geschichte. – Die Erinnerungsbuch-Kollektion von Lumière & Co. Paris
 
-Neun Erinnerungsbücher zum Ausfüllen, alle im DIN-A5-Hochformat und mit demselben Cover:
+Neun Erinnerungsbücher zum Ausfüllen, alle im DIN-A5-Hochformat und mit demselben Cover-Design:
 tiefschwarz, weiße Schrift, das originale Lumière-&-Co.-Logo und ein feiner Sternenhimmel.
+Auf jeder Vorderseite steht unter dem Titel die Widmung der Ausgabe, z. B. „Für meine Oma“.
 Jede Ausgabe hat eigene Kapitel, eigene Fragen und eigene kreative Erinnerungsseiten.
 
 | Ordner | Ausgabe | Kapitel |
@@ -29,7 +30,7 @@ Jede Ausgabe hat eigene Kapitel, eigene Fragen und eigene kreative Erinnerungsse
 - `Kollektionsuebersicht.pdf` – alle neun Ausgaben auf einen Blick (Kapitel, Beispielfragen, Seitenvorschauen, technische Daten)
 - `Lumiere-Co-Paris_Erzaehl-mir-deine-Geschichte_Kollektion.zip` – die vollständige Kollektion inklusive aller Produktionsdateien
 - `Produktionsdateien/`
-  - `umschlag/` – Cover-Vorderseite einzeln (für alle Ausgaben gleich) und Softcover-Umschläge mit Rücken je Ausgabe
+  - `umschlag/` – Softcover-Umschläge mit Rücken je Ausgabe
   - `vorschau/` – Cover-Vorderseite und Rückseiten in 300 dpi, Seitenübersichten jeder Ausgabe
   - `illustrationen/` – alle Sternbild-Illustrationen als SVG (für helle und dunkle Untergründe)
   - `assets/` – Originallogo (unverändert) und Druckfassung, Schriften, Farbprofil

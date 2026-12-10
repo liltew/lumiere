@@ -1,8 +1,8 @@
 # Qualitätskontrolle – „Erzähl mir deine Geschichte.“
 
-Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzeit 4.1 min).
+Automatisch erzeugt von `quellcode/build.py` am 10.12.2026 um 06:10 Uhr (Laufzeit 2.5 min).
 
-**Ergebnis: 0 offene Befunde** in 49 geprüften Dateien/Ausgaben.
+**Ergebnis: 0 offene Befunde** in 48 geprüften Dateien/Ausgaben.
 
 ## Was geprüft wird
 
@@ -18,15 +18,15 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 
 ### Bruder
 
-- ✔ Bauzeit: 26 s
+- ✔ Bauzeit: 16 s
 
 ### Erzaehl-mir-deine-Geschichte_Bruder_Cover_Druck.pdf
 
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 2 Seiten
 - ✔ Seitenanzahl: 2
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -47,8 +47,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 46 Seiten
 - ✔ Seitenanzahl: 46
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm, ohne Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–879 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–879 ppi
 - ✔ Seitenzahlen: fortlaufend 3–44 (ohne Kapitelauftakte)
 - ✔ Inhaltsverzeichnis: 11 Einträge stimmen mit den Seiten überein
 - ✔ Inhaltsverzeichnis klickbar: 71 interne Links, Lesezeichen vorhanden
@@ -61,18 +61,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
 - ✔ Seitenanzahl: 1
 - ✔ Format/TrimBox/BleedBox: 299.5 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
-- ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
-- ✔ PDF/X-4 OutputIntent: FOGRA39
-
-### Erzaehl-mir-deine-Geschichte_Cover-Vorderseite_alle-Ausgaben_Druck.pdf
-
-- ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
-- ✔ Seitenanzahl: 1
-- ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–408 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -81,8 +71,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 2 Seiten
 - ✔ Seitenanzahl: 2
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -103,8 +93,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 46 Seiten
 - ✔ Seitenanzahl: 46
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm, ohne Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–879 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–879 ppi
 - ✔ Seitenzahlen: fortlaufend 3–44 (ohne Kapitelauftakte)
 - ✔ Inhaltsverzeichnis: 11 Einträge stimmen mit den Seiten überein
 - ✔ Inhaltsverzeichnis klickbar: 71 interne Links, Lesezeichen vorhanden
@@ -117,8 +107,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
 - ✔ Seitenanzahl: 1
 - ✔ Format/TrimBox/BleedBox: 299.5 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -127,8 +117,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 2 Seiten
 - ✔ Seitenanzahl: 2
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -149,8 +139,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 46 Seiten
 - ✔ Seitenanzahl: 46
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm, ohne Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Semi-Bold, InterL, InterL-Light, InterL-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–879 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, Cormorant-Semi-Bold, InterL, InterL-Light, InterL-Medium
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–879 ppi
 - ✔ Seitenzahlen: fortlaufend 3–44 (ohne Kapitelauftakte)
 - ✔ Inhaltsverzeichnis: 11 Einträge stimmen mit den Seiten überein
 - ✔ Inhaltsverzeichnis klickbar: 71 interne Links, Lesezeichen vorhanden
@@ -163,8 +153,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
 - ✔ Seitenanzahl: 1
 - ✔ Format/TrimBox/BleedBox: 299.5 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -173,8 +163,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 2 Seiten
 - ✔ Seitenanzahl: 2
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -195,8 +185,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 46 Seiten
 - ✔ Seitenanzahl: 46
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm, ohne Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–879 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–879 ppi
 - ✔ Seitenzahlen: fortlaufend 3–44 (ohne Kapitelauftakte)
 - ✔ Inhaltsverzeichnis: 11 Einträge stimmen mit den Seiten überein
 - ✔ Inhaltsverzeichnis klickbar: 71 interne Links, Lesezeichen vorhanden
@@ -209,8 +199,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
 - ✔ Seitenanzahl: 1
 - ✔ Format/TrimBox/BleedBox: 299.5 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -219,8 +209,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 2 Seiten
 - ✔ Seitenanzahl: 2
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -241,8 +231,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 46 Seiten
 - ✔ Seitenanzahl: 46
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm, ohne Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–879 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–879 ppi
 - ✔ Seitenzahlen: fortlaufend 3–44 (ohne Kapitelauftakte)
 - ✔ Inhaltsverzeichnis: 11 Einträge stimmen mit den Seiten überein
 - ✔ Inhaltsverzeichnis klickbar: 71 interne Links, Lesezeichen vorhanden
@@ -255,8 +245,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
 - ✔ Seitenanzahl: 1
 - ✔ Format/TrimBox/BleedBox: 299.5 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -265,8 +255,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 2 Seiten
 - ✔ Seitenanzahl: 2
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -287,8 +277,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 46 Seiten
 - ✔ Seitenanzahl: 46
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm, ohne Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–879 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–879 ppi
 - ✔ Seitenzahlen: fortlaufend 3–44 (ohne Kapitelauftakte)
 - ✔ Inhaltsverzeichnis: 11 Einträge stimmen mit den Seiten überein
 - ✔ Inhaltsverzeichnis klickbar: 71 interne Links, Lesezeichen vorhanden
@@ -301,8 +291,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
 - ✔ Seitenanzahl: 1
 - ✔ Format/TrimBox/BleedBox: 299.5 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -311,8 +301,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 2 Seiten
 - ✔ Seitenanzahl: 2
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -333,8 +323,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 46 Seiten
 - ✔ Seitenanzahl: 46
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm, ohne Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–879 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–879 ppi
 - ✔ Seitenzahlen: fortlaufend 3–44 (ohne Kapitelauftakte)
 - ✔ Inhaltsverzeichnis: 11 Einträge stimmen mit den Seiten überein
 - ✔ Inhaltsverzeichnis klickbar: 71 interne Links, Lesezeichen vorhanden
@@ -347,8 +337,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
 - ✔ Seitenanzahl: 1
 - ✔ Format/TrimBox/BleedBox: 299.5 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -357,8 +347,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 2 Seiten
 - ✔ Seitenanzahl: 2
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -379,8 +369,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 46 Seiten
 - ✔ Seitenanzahl: 46
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm, ohne Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–879 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–879 ppi
 - ✔ Seitenzahlen: fortlaufend 3–44 (ohne Kapitelauftakte)
 - ✔ Inhaltsverzeichnis: 11 Einträge stimmen mit den Seiten überein
 - ✔ Inhaltsverzeichnis klickbar: 71 interne Links, Lesezeichen vorhanden
@@ -393,8 +383,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
 - ✔ Seitenanzahl: 1
 - ✔ Format/TrimBox/BleedBox: 299.5 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -403,8 +393,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 2 Seiten
 - ✔ Seitenanzahl: 2
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
@@ -425,8 +415,8 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 46 Seiten
 - ✔ Seitenanzahl: 46
 - ✔ Format/TrimBox/BleedBox: 148 × 210 mm, ohne Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–879 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, Cormorant-Semi-Bold, Inter-Medium, InterL, InterL-Light, InterL-Medium
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–879 ppi
 - ✔ Seitenzahlen: fortlaufend 3–44 (ohne Kapitelauftakte)
 - ✔ Inhaltsverzeichnis: 11 Einträge stimmen mit den Seiten überein
 - ✔ Inhaltsverzeichnis klickbar: 71 interne Links, Lesezeichen vorhanden
@@ -439,14 +429,14 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 - ✔ Layout: kein Überlauf, Schreibflächen ≥ 2 Linien, Seitenzahl: 1 Seiten
 - ✔ Seitenanzahl: 1
 - ✔ Format/TrimBox/BleedBox: 299.5 × 210 mm + 3 mm Beschnitt
-- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, InterL, InterL-Light
-- ✔ Bildauflösung ≥ 300 dpi: Logo 408–635 ppi
+- ✔ Schriften eingebettet: Cormorant-Italic, Cormorant-Medium, Cormorant-Medium-Italic, InterL, InterL-Light
+- ✔ Bildauflösung ≥ 300 dpi: Logo 510–635 ppi
 - ✔ Farbraum: nur CMYK/Graustufen (FOGRA39-OutputIntent)
 - ✔ PDF/X-4 OutputIntent: FOGRA39
 
 ### Haustier
 
-- ✔ Bauzeit: 30 s
+- ✔ Bauzeit: 17 s
 
 ### Illustrationen
 
@@ -462,28 +452,28 @@ Automatisch erzeugt von `quellcode/build.py` am 09.12.2026 um 14:27 Uhr (Laufzei
 
 ### Mama
 
-- ✔ Bauzeit: 24 s
+- ✔ Bauzeit: 16 s
 
 ### Oma
 
-- ✔ Bauzeit: 24 s
+- ✔ Bauzeit: 15 s
 
 ### Onkel
 
-- ✔ Bauzeit: 26 s
+- ✔ Bauzeit: 16 s
 
 ### Opa
 
-- ✔ Bauzeit: 27 s
+- ✔ Bauzeit: 17 s
 
 ### Papa
 
-- ✔ Bauzeit: 26 s
+- ✔ Bauzeit: 17 s
 
 ### Schwester
 
-- ✔ Bauzeit: 26 s
+- ✔ Bauzeit: 16 s
 
 ### Tante
 
-- ✔ Bauzeit: 26 s
+- ✔ Bauzeit: 16 s

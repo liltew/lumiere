@@ -104,18 +104,14 @@ def innenteil_html(A: dict, modus: S.Modus, mit_umschlag: bool = False) -> str:
     pages, _ = seitenfolge(A)
     body = "".join(S.render(p, A, modus) for p in pages)
     if mit_umschlag:
-        body = umschlag.u1_seite() + body + umschlag.u4_seite(A)
+        body = umschlag.u1_seite(A) + body + umschlag.u4_seite(A)
     titel = f"Erzähl mir deine Geschichte. – {A['ausgabe_label']}"
     return _doc(body, titel, A, beschnitt=modus.druck)
 
 
 def cover_html(A: dict) -> str:
-    body = umschlag.u1_seite() + umschlag.u4_seite(A)
+    body = umschlag.u1_seite(A) + umschlag.u4_seite(A)
     return _doc(body, f"Erzähl mir deine Geschichte. – Umschlag – {A['ausgabe_label']}", A, beschnitt=True)
-
-
-def cover_vorne_html() -> str:
-    return _doc(umschlag.u1_seite(), "Erzähl mir deine Geschichte. – Umschlag Vorderseite", None, beschnitt=True)
 
 
 def spread_html(A: dict, ruecken: float = RUECKEN_MM) -> str:

@@ -266,13 +266,11 @@ def main() -> int:
     logo.druckfassungen()
     B.ok("Logo", "Druckfassungen pixelgleich mit Original", "weiß und schwarz, 900 × 223 px")
 
-    # Cover-Vorderseite (für alle Ausgaben identisch)
+    # Die Vorderseite trägt die Widmung der Ausgabe („Für meine Oma“ …) und steckt
+    # daher in der Coverdatei bzw. im Softcover-Umschlag jeder Ausgabe.
     UMSCHLAG.mkdir(parents=True, exist_ok=True)
     VORSCHAU.mkdir(parents=True, exist_ok=True)
-    u1 = UMSCHLAG / f"{PRAEFIX}_Cover-Vorderseite_alle-Ausgaben_Druck.pdf"
-    doc = buch.schreibe_pdf(buch.cover_vorne_html(), u1, pdfx=True)
-    qa.layout_pruefen(doc, u1.name, 1, B)
-    qa.pdf_pruefen(u1, B, seiten_soll=1, breite_mm=TRIM_W, hoehe_mm=TRIM_H, beschnitt=True, pdfx=True)
+    (UMSCHLAG / f"{PRAEFIX}_Cover-Vorderseite_alle-Ausgaben_Druck.pdf").unlink(missing_ok=True)
 
     ausgaben, bilder = [], {}
     for key in auswahl:
